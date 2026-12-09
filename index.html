@@ -1,0 +1,1265 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国古代民间故事_老版精品连环画_传统故事连环画</title>
+<meta name="description" content="连环画阁官方网站，专注中国古代民间故事老版精品连环画的数字化整理与展示，为连环画爱好者与企业提供高清正版内容生态与社区平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='12'%20fill='%237a2f1f'/%3E%3Cpath%20d='M14%2018h16v28H14z'%20fill='%23e8d7b8'/%3E%3Cpath%20d='M34%2018h16v28H34z'%20fill='%23d9b48a'/%3E%3Cpath%20d='M30%2014v36'%20stroke='%23402a1a'%20stroke-width='3'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#2b2118;
+  --ink-soft:#5a4a3a;
+  --paper:#f4ecdd;
+  --paper-2:#efe3cd;
+  --brick:#a8402a;
+  --brick-deep:#7a2f1f;
+  --gold:#c08a3e;
+  --gold-soft:#e3c28a;
+  --line:#d8c6a8;
+  --shadow:0 10px 30px rgba(90,58,30,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:118px}
+body{
+  font-family:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- 公告 + 页头 吸顶 ---------- */
+.top-fix{position:sticky;top:0;z-index:60}
+.notice{
+  background:var(--brick-deep);
+  color:#f6e9d4;
+  font-size:13.5px;
+  letter-spacing:.2px;
+}
+.notice .wrap{
+  display:flex;align-items:center;gap:14px;
+  padding:8px 0;
+}
+.notice-tag{
+  flex:none;background:var(--gold);color:#3a2412;
+  font-weight:700;font-size:12px;padding:2px 10px;border-radius:2px;letter-spacing:1px;
+}
+.notice-track{overflow:hidden;flex:1;white-space:nowrap}
+.notice-track span{display:inline-block;padding-left:100%;animation:slide 26s linear infinite}
+@keyframes slide{0%{transform:translateX(0)}100%{transform:translateX(-100%)}}
+@media(prefers-reduced-motion:reduce){.notice-track span{animation:none;padding-left:0;white-space:normal}}
+.notice-close{flex:none;font-size:16px;line-height:1;opacity:.75;padding:0 4px}
+.notice-close:hover{opacity:1}
+
+header.site-head{
+  background:rgba(244,236,221,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 2px 12px rgba(90,58,30,.06);
+}
+.head-inner{display:flex;align-items:center;gap:26px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;flex:none}
+.brand-mark{width:42px;height:42px;flex:none}
+.brand-txt strong{display:block;font-size:20px;letter-spacing:2px;color:var(--brick-deep)}
+.brand-txt small{display:block;font-size:11px;letter-spacing:3px;color:var(--ink-soft);font-family:system-ui,sans-serif}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:22px;font-size:15px}
+nav.main-nav a{
+  position:relative;padding:6px 2px;color:var(--ink-soft);transition:color .25s;
+}
+nav.main-nav a::after{
+  content:"";position:absolute;left:50%;bottom:0;width:0;height:2px;background:var(--brick);
+  transition:.28s;transform:translateX(-50%);
+}
+nav.main-nav a:hover{color:var(--brick-deep)}
+nav.main-nav a:hover::after{width:100%}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:6px;
+  border:1px solid var(--line);background:#fbf6ec;border-radius:2px;
+  padding:5px 8px;min-width:200px;
+}
+.search-box input{
+  border:none;background:transparent;outline:none;font-family:inherit;
+  font-size:14px;color:var(--ink);width:100%;
+}
+.search-box button{
+  flex:none;color:var(--brick-deep);font-size:14px;padding:2px 4px;
+}
+.search-fb{
+  position:absolute;left:0;right:0;top:calc(100% + 8px);
+  background:#fbf6ec;border:1px solid var(--line);box-shadow:var(--shadow);
+  border-radius:3px;padding:8px 12px;font-size:13.5px;color:var(--ink-soft);
+  display:none;z-index:70;
+}
+.search-fb.show{display:block}
+.head-wrap{position:relative}
+.nav-toggle{display:none;font-size:22px;color:var(--brick-deep);padding:4px 8px;border:1px solid var(--line);border-radius:3px}
+@media(max-width:900px){
+  .head-inner{flex-wrap:wrap;gap:12px}
+  .nav-toggle{display:block;margin-left:auto}
+  nav.main-nav{order:5;flex-basis:100%;display:none;margin-left:0}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:0;border-top:1px solid var(--line);margin-top:8px}
+  nav.main-nav li{border-bottom:1px solid var(--line)}
+  nav.main-nav a{display:block;padding:11px 4px}
+  .search-box{order:4;flex-basis:100%;margin-left:0;min-width:0}
+}
+
+/* ---------- 通用标题 ---------- */
+.sec{padding:66px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:34px;flex-wrap:wrap}
+.sec-head h2{
+  font-size:clamp(22px,2.6vw,30px);letter-spacing:1.5px;
+  position:relative;padding-left:16px;color:var(--brick-deep);
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:14%;height:72%;width:4px;background:var(--gold);border-radius:2px;
+}
+.sec-head p{color:var(--ink-soft);font-size:14.5px;max-width:560px}
+.kw{color:var(--brick);font-weight:700}
+
+/* ---------- 首屏 ---------- */
+.hero{padding:54px 0 70px;background:
+  radial-gradient(circle at 88% 12%,rgba(192,138,62,.14),transparent 46%),
+  radial-gradient(circle at 6% 88%,rgba(168,64,42,.08),transparent 50%);}
+.hero-grid{display:grid;grid-template-columns:5fr 5fr;gap:52px;align-items:center}
+.hero-copy .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:3px;
+  color:var(--brick);border:1px solid var(--gold-soft);padding:4px 12px;border-radius:2px;background:#fdf8ee;
+}
+.hero-copy h1{
+  font-size:clamp(30px,4.4vw,50px);line-height:1.28;letter-spacing:2px;
+  margin:20px 0 8px;color:var(--ink);
+}
+.hero-copy h1 em{font-style:normal;color:var(--brick-deep);position:relative}
+.hero-copy h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:4px;height:10px;background:rgba(192,138,62,.28);z-index:-1;
+}
+.hero-lead{font-size:15.5px;color:var(--ink-soft);margin-top:18px;text-align:justify}
+.hero-stats{display:flex;gap:34px;margin:28px 0;flex-wrap:wrap}
+.stat b{display:block;font-size:30px;color:var(--brick-deep);letter-spacing:1px;font-family:Georgia,serif}
+.stat span{font-size:12.5px;letter-spacing:1.5px;color:var(--ink-soft)}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;padding:11px 24px;font-size:15px;
+  letter-spacing:1px;border-radius:2px;transition:.25s;border:1px solid transparent;
+}
+.btn-primary{background:var(--brick-deep);color:#f7ecdb}
+.btn-primary:hover{background:var(--brick);transform:translateY(-2px);box-shadow:0 8px 20px rgba(122,47,31,.24)}
+.btn-ghost{border-color:var(--brick-deep);color:var(--brick-deep);background:transparent}
+.btn-ghost:hover{background:var(--brick-deep);color:#f7ecdb}
+.hero-visual{position:relative}
+.hero-frame{
+  border:10px solid #fbf6ec;box-shadow:var(--shadow);border-radius:3px;overflow:hidden;
+  transform:rotate(-1.2deg);background:#fbf6ec;
+}
+.hero-frame img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.hero-stamp{
+  position:absolute;right:-14px;bottom:-18px;width:104px;height:104px;border-radius:50%;
+  background:var(--brick-deep);color:#f3dfba;display:grid;place-items:center;text-align:center;
+  font-size:13px;line-height:1.4;letter-spacing:2px;box-shadow:0 8px 22px rgba(122,47,31,.3);
+  border:2px dashed rgba(243,223,186,.5);
+}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:38px}
+  .hero-frame{transform:none}
+  .hero-stamp{right:6px;bottom:-16px;width:88px;height:88px;font-size:11.5px}
+}
+
+/* ---------- 焦点内容（门户焦点 1+3） ---------- */
+.focus-grid{display:grid;grid-template-columns:7fr 5fr;gap:30px}
+.focus-main{
+  background:#fbf6ec;border:1px solid var(--line);border-radius:3px;overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+}
+.focus-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.focus-body{padding:22px 24px 24px}
+.tag-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{
+  font-size:11.5px;letter-spacing:1px;padding:2px 9px;border-radius:2px;
+  background:var(--paper-2);color:var(--brick-deep);border:1px solid var(--line);
+  font-family:system-ui,sans-serif;
+}
+.focus-body h3{font-size:21px;line-height:1.5;margin-bottom:10px;color:var(--ink)}
+.focus-body p{font-size:14.5px;color:var(--ink-soft);text-align:justify}
+.meta-row{display:flex;align-items:center;gap:14px;margin-top:14px;font-size:12.5px;color:var(--ink-soft);flex-wrap:wrap}
+.meta-row .author{color:var(--brick-deep);font-weight:600}
+.act-row{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.act{
+  font-size:12.5px;padding:5px 12px;border:1px solid var(--line);border-radius:2px;
+  background:#fbf6ec;color:var(--ink-soft);transition:.2s;font-family:system-ui,sans-serif;
+}
+.act:hover{border-color:var(--brick);color:var(--brick-deep)}
+.act.liked{background:var(--brick-deep);color:#f7ecdb;border-color:var(--brick-deep)}
+.act.saved{background:var(--gold);color:#3a2412;border-color:var(--gold)}
+
+.focus-list{display:flex;flex-direction:column;gap:0;border-top:2px solid var(--brick-deep)}
+.focus-item{
+  display:flex;gap:16px;padding:16px 0;border-bottom:1px dashed var(--line);align-items:flex-start;
+}
+.focus-item .num{
+  font-family:Georgia,serif;font-size:26px;color:var(--gold);line-height:1;flex:none;width:38px;
+}
+.focus-item h3{font-size:16.5px;line-height:1.5;margin-bottom:6px}
+.focus-item p{font-size:13.5px;color:var(--ink-soft);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.focus-item .meta-row{margin-top:6px}
+@media(max-width:900px){.focus-grid{grid-template-columns:1fr}}
+
+/* ---------- 视频条目列表 ---------- */
+.video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.vcard{
+  background:#fbf6ec;border:1px solid var(--line);border-radius:3px;overflow:hidden;
+  display:flex;flex-direction:column;transition:.28s;
+}
+.vcard:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--gold-soft)}
+.vcard-cover{position:relative;overflow:hidden}
+.vcard-cover img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.vcard:hover .vcard-cover img{transform:scale(1.04)}
+.play-dot{
+  position:absolute;right:12px;bottom:12px;width:38px;height:38px;border-radius:50%;
+  background:rgba(43,33,24,.66);display:grid;place-items:center;color:#f6e9d4;font-size:12px;
+  backdrop-filter:blur(2px);
+}
+.vcard-body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.vcard-body h3{font-size:16.5px;line-height:1.55;margin-bottom:8px}
+.vcard-body p{font-size:13.5px;color:var(--ink-soft);flex:1;text-align:justify}
+.vcard-body .meta-row{font-size:12px;gap:10px;margin-top:10px}
+@media(max-width:960px){.video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.video-grid{grid-template-columns:1fr}}
+
+/* ---------- 关键词深度解析 ---------- */
+.deep{background:linear-gradient(180deg,#efe3cd 0%,#f4ecdd 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.deep-grid{display:grid;grid-template-columns:1fr 320px;gap:46px;align-items:start}
+.deep article h3{
+  font-size:19px;color:var(--brick-deep);margin:26px 0 10px;letter-spacing:.5px;
+  padding-left:12px;border-left:3px solid var(--gold);
+}
+.deep article h3:first-child{margin-top:0}
+.deep article p{font-size:15px;color:var(--ink-soft);text-align:justify;margin-bottom:12px}
+.deep aside{
+  background:#fbf6ec;border:1px solid var(--line);border-radius:3px;padding:22px 22px 24px;
+  box-shadow:var(--shadow);position:sticky;top:130px;
+}
+.deep aside h3{font-size:16px;color:var(--brick-deep);margin-bottom:14px;letter-spacing:1px}
+.deep aside ul li{
+  font-size:13.5px;padding:9px 0;border-bottom:1px dashed var(--line);color:var(--ink-soft);
+  display:flex;justify-content:space-between;gap:10px;
+}
+.deep aside ul li:last-child{border-bottom:none}
+.deep aside b{color:var(--brick);font-family:Georgia,serif}
+@media(max-width:960px){.deep-grid{grid-template-columns:1fr}.deep aside{position:static}}
+
+/* ---------- 专题 ---------- */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.topic{
+  background:#fbf6ec;border:1px solid var(--line);border-radius:3px;padding:24px 22px 22px;
+  display:flex;flex-direction:column;transition:.28s;position:relative;overflow:hidden;
+}
+.topic::before{content:"";position:absolute;top:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,var(--brick),var(--gold))}
+.topic:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.topic .status{
+  align-self:flex-start;font-size:11.5px;letter-spacing:1px;padding:2px 9px;border-radius:2px;
+  background:var(--brick-deep);color:#f3dfba;font-family:system-ui,sans-serif;margin-bottom:12px;
+}
+.topic .status.up{background:var(--gold);color:#3a2412}
+.topic h3{font-size:18px;line-height:1.5;margin-bottom:8px;color:var(--ink)}
+.topic > p{font-size:13.5px;color:var(--ink-soft);margin-bottom:14px}
+.topic ul{font-size:13.5px;display:flex;flex-direction:column;gap:8px;margin-bottom:14px;flex:1}
+.topic ul li{padding-left:16px;position:relative;color:var(--ink-soft);line-height:1.6}
+.topic ul li::before{content:"▪";position:absolute;left:0;color:var(--gold)}
+.link-more{font-size:13px;color:var(--brick-deep);letter-spacing:1px;font-family:system-ui,sans-serif}
+.link-more:hover{text-decoration:underline}
+@media(max-width:960px){.topic-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.topic-grid{grid-template-columns:1fr}}
+
+/* ---------- 作者矩阵（双列简介） ---------- */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.author{
+  display:flex;gap:18px;background:#fbf6ec;border:1px solid var(--line);border-radius:3px;
+  padding:20px;transition:.28s;
+}
+.author:hover{border-color:var(--gold-soft);box-shadow:var(--shadow)}
+.avatar{
+  flex:none;width:66px;height:66px;border-radius:50%;display:grid;place-items:center;
+  font-size:24px;color:#f6e9d4;letter-spacing:1px;box-shadow:inset 0 0 0 3px rgba(255,255,255,.35);
+}
+.author-info h3{font-size:17px;margin-bottom:4px}
+.author-info .field{font-size:12.5px;color:var(--brick);letter-spacing:1px;margin-bottom:6px;font-family:system-ui,sans-serif}
+.author-info .nums{font-size:12px;color:var(--ink-soft);margin-bottom:8px;display:flex;gap:14px;flex-wrap:wrap}
+.author-info p{font-size:13.5px;color:var(--ink-soft);text-align:justify}
+.author-info .link-more{display:inline-block;margin-top:8px;font-size:12.5px}
+@media(max-width:820px){.author-grid{grid-template-columns:1fr}}
+
+/* ---------- 评论（双列短评） ---------- */
+.comment-wrap{background:var(--paper-2);border-radius:4px;padding:40px 0}
+.cmt-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cmt{
+  background:#fbf6ec;border:1px solid var(--line);border-radius:3px;padding:18px 20px;
+  display:flex;flex-direction:column;gap:8px;
+}
+.cmt-top{display:flex;align-items:center;gap:10px}
+.cmt-top .mini-av{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:14px;color:#f6e9d4;flex:none}
+.cmt-top strong{font-size:14px}
+.cmt-top .stars{margin-left:auto;color:var(--gold);font-size:12px;letter-spacing:1px}
+.cmt p{font-size:14px;color:var(--ink-soft);text-align:justify}
+.cmt time{font-size:11.5px;color:#9c8a72;font-family:system-ui,sans-serif}
+@media(max-width:760px){.cmt-grid{grid-template-columns:1fr}}
+
+/* ---------- 企业动态 / 合作 ---------- */
+.dual{display:grid;grid-template-columns:7fr 5fr;gap:44px;align-items:start}
+.news-list li{
+  display:grid;grid-template-columns:88px 1fr;gap:18px;padding:16px 0;border-bottom:1px dashed var(--line);
+}
+.news-list time{font-size:12.5px;color:var(--brick);font-family:Georgia,serif;letter-spacing:1px}
+.news-list h3{font-size:16px;margin-bottom:4px}
+.news-list p{font-size:13.5px;color:var(--ink-soft)}
+.partner-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.partner{
+  border:1px solid var(--line);background:#fbf6ec;border-radius:3px;padding:16px 12px;
+  text-align:center;font-size:14px;letter-spacing:1px;color:var(--ink-soft);
+  transition:.22s;
+}
+.partner:hover{background:var(--paper-2);color:var(--brick-deep);border-color:var(--gold-soft)}
+@media(max-width:900px){.dual{grid-template-columns:1fr}}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:900px;margin:0 auto}
+.faq details{
+  background:#fbf6ec;border:1px solid var(--line);border-radius:3px;margin-bottom:12px;
+  transition:.25s;
+}
+.faq details[open]{border-color:var(--gold-soft);box-shadow:var(--shadow)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:16px 52px 16px 20px;font-size:16px;font-weight:600;
+  color:var(--ink);position:relative;letter-spacing:.5px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+  font-size:22px;color:var(--brick);font-weight:400;transition:transform .25s;
+}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 20px 18px;font-size:14px;color:var(--ink-soft);text-align:justify}
+
+/* ---------- 投稿条 ---------- */
+.submit-band{
+  background:linear-gradient(120deg,var(--brick-deep),var(--brick));
+  color:#f6e9d4;border-radius:4px;padding:44px 48px;display:flex;align-items:center;gap:32px;flex-wrap:wrap;
+  justify-content:space-between;box-shadow:0 14px 34px rgba(122,47,31,.22);
+}
+.submit-band h2{font-size:clamp(20px,2.4vw,27px);letter-spacing:1.5px;margin-bottom:8px}
+.submit-band p{font-size:14px;opacity:.86;max-width:540px}
+.submit-band .btn-primary{background:var(--gold);color:#3a2412}
+.submit-band .btn-primary:hover{background:var(--gold-soft)}
+@media(max-width:640px){.submit-band{padding:32px 24px}}
+
+/* ---------- 页脚 ---------- */
+footer{
+  background:#2b2118;color:#c9b89e;padding:56px 0 0;margin-top:0;
+}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:38px;padding-bottom:40px}
+.foot-brand .brand-txt strong{color:#f0e0c6;font-size:19px;letter-spacing:2px;display:block}
+.foot-brand .brand-txt small{color:#9c8a72;font-size:11px;letter-spacing:3px}
+.foot-brand p{font-size:13px;line-height:1.9;margin-top:16px;color:#a79478;max-width:320px}
+.foot-col h3{font-size:14px;color:#f0e0c6;letter-spacing:2px;margin-bottom:14px}
+.foot-col ul li{margin-bottom:9px;font-size:13px}
+.foot-col ul a:hover{color:var(--gold-soft)}
+.foot-bottom{
+  border-top:1px solid rgba(201,184,158,.16);padding:20px 0 26px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#8d7a61;
+}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr;gap:28px}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* ---------- 回到顶部 & Toast & 弹窗 ---------- */
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;
+  background:var(--brick-deep);color:#f6e9d4;display:grid;place-items:center;font-size:18px;
+  box-shadow:0 8px 22px rgba(43,33,24,.3);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brick);transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#2b2118;color:#f3dfba;padding:11px 22px;border-radius:3px;font-size:13.5px;
+  letter-spacing:.5px;opacity:0;pointer-events:none;transition:.3s;z-index:95;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(43,33,24,.55);display:none;place-items:center;z-index:100;padding:20px;
+}
+.modal.open{display:grid}
+.modal-card{
+  background:var(--paper);border-radius:4px;max-width:520px;width:100%;padding:30px 30px 26px;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);position:relative;max-height:86vh;overflow:auto;
+}
+.modal-card h3{font-size:20px;color:var(--brick-deep);margin-bottom:10px;letter-spacing:1px}
+.modal-card p{font-size:14px;color:var(--ink-soft);margin-bottom:16px}
+.modal-card textarea,.modal-card input{
+  width:100%;border:1px solid var(--line);background:#fbf6ec;border-radius:2px;padding:10px 12px;
+  font-family:inherit;font-size:14px;margin-bottom:12px;outline:none;color:var(--ink);
+}
+.modal-card textarea:focus,.modal-card input:focus{border-color:var(--gold)}
+.modal-close{position:absolute;right:14px;top:12px;font-size:22px;color:var(--ink-soft);line-height:1}
+.modal-close:hover{color:var(--brick)}
+
+/* 小工具 */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.chip{
+  font-size:13px;padding:6px 16px;border-radius:20px;border:1px solid var(--line);
+  background:#fbf6ec;color:var(--ink-soft);transition:.22s;font-family:system-ui,sans-serif;
+}
+.chip.active,.chip:hover{background:var(--brick-deep);color:#f3dfba;border-color:var(--brick-deep)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ============ 公告条 + 页头 ============ -->
+<div class="top-fix">
+  <div class="notice" id="noticeBar">
+    <div class="wrap">
+      <span class="notice-tag">更新</span>
+      <div class="notice-track"><span>《牛郎织女》1962年上海人美版高清修复全册上线 · 民间故事专题“灶王爷传说”新增7册 · 老版连环画口述史征集第三期开放报名 · 12月精品内容榜单已发布</span></div>
+      <button class="notice-close" id="noticeClose" aria-label="关闭公告">×</button>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="wrap head-wrap">
+      <div class="head-inner">
+        <a class="brand" href="#top">
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="64" height="64" rx="10" fill="#7a2f1f"/>
+            <path d="M13 17h17v30H13z" fill="#e8d7b8"/>
+            <path d="M34 17h17v30H34z" fill="#d9b48a"/>
+            <path d="M31.5 13v38" stroke="#402a1a" stroke-width="3"/>
+            <path d="M18 24h7M18 30h7M18 36h5M39 24h7M39 30h7M39 36h5" stroke="#8a5a3a" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-txt">
+            <strong>连环画阁</strong>
+            <small>LIANHUANHUA PAVILION</small>
+          </span>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰</button>
+
+        <nav class="main-nav" id="mainNav" aria-label="主导航">
+          <ul>
+            <li><a href="#hero">首页</a></li>
+            <li><a href="#focus">焦点</a></li>
+            <li><a href="#videos">精品内容</a></li>
+            <li><a href="#topics">专题企划</a></li>
+            <li><a href="#authors">创作者</a></li>
+            <li><a href="#comments">口碑</a></li>
+            <li><a href="#faq">帮助</a></li>
+          </ul>
+        </nav>
+
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索故事名、画者或专题…" aria-label="站内搜索">
+          <button id="searchBtn" aria-label="搜索">搜索</button>
+        </div>
+        <div class="search-fb" id="searchFb"></div>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- ============ 首屏 ============ -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">官方网站 · 老版连环画数字馆</span>
+        <h1>中国古代民间故事<em>老版精品连环画</em></h1>
+        <p class="hero-lead">
+          连环画阁是专注中国古代民间故事老版精品连环画的品牌平台。我们以专业修复与高清影印，把上世纪五十至八十年代的一版一印、老版精品重新带回屏幕，为读者、藏家与创作者搭建值得信赖的内容生态。官网收录民间传说、神话寓言、地方故事等多元题材，坚持正版授权与匠心呈现。
+        </p>
+        <div class="hero-stats">
+          <div class="stat"><b>1,280+</b><span>修复上架册数</span></div>
+          <div class="stat"><b>96.4%</b><span>读者口碑好评</span></div>
+          <div class="stat"><b>18.6万</b><span>社区注册用户</span></div>
+        </div>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#videos">进入精品库</a>
+          <a class="btn btn-ghost" href="#topics">看专题企划</a>
+          <a class="btn btn-ghost" href="#submit" data-modal="submit">投稿与上传</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <figure class="hero-frame">
+          <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20680'%3E%3Cdefs%3E%3ClinearGradient%20id='sky'%20x1='0'%20y1='0'%20x2='0'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%23e9d9b8'/%3E%3Cstop%20offset='1'%20stop-color='%23d8bd90'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='800'%20height='680'%20fill='url(%23sky)'/%3E%3Ccircle%20cx='620'%20cy='140'%20r='64'%20fill='%23c08a3e'%20opacity='.55'/%3E%3Cpath%20d='M0%20460%20Q200%20380%20400%20440%20T800%20410%20V680H0Z'%20fill='%238a5a3a'/%3E%3Cpath%20d='M0%20530%20Q240%20470%20460%20520%20T800%20490%20V680H0Z'%20fill='%236b4028'/%3E%3Cpath%20d='M420%20320%20L470%20240%20L520%20320%20Z'%20fill='%237a2f1f'/%3E%3Crect%20x='438'%20y='320'%20width='64'%20height='150'%20fill='%23e8d7b8'/%3E%3Cpath%20d='M455%20350h30v22h-30z'%20fill='%23a8402a'/%3E%3Cpath%20d='M455%20390h30v22h-30z'%20fill='%23a8402a'/%3E%3Crect%20x='468'%20y='320'%20width='4'%20height='150'%20fill='%235a3a22'/%3E%3Cpath%20d='M140%20470%20Q170%20400%20190%20470'%20stroke='%233f2a1a'%20stroke-width='8'%20fill='none'/%3E%3Ccircle%20cx='190'%20cy='386'%20r='24'%20fill='%23e8d7b8'/%3E%3Cpath%20d='M160%20470%20L190%20390%20L222%20470'%20stroke='%233f2a1a'%20stroke-width='26'%20fill='none'%20stroke-linecap='round'/%3E%3Cpath%20d='M640%20470%20Q672%20410%20700%20470'%20stroke='%233f2a1a'%20stroke-width='8'%20fill='none'/%3E%3Ccircle%20cx='700'%20cy='396'%20r='22'%20fill='%23e8d7b8'/%3E%3Cpath%20d='M672%20470%20L700%20400%20L730%20470'%20stroke='%233f2a1a'%20stroke-width='24'%20fill='none'%20stroke-linecap='round'/%3E%3Cpath%20d='M80%20120%20q30%20-26%2060%200%20q30%20-26%2060%200'%20stroke='%23a8402a'%20stroke-width='5'%20fill='none'/%3E%3C/svg%3E" alt="老版连环画风格的《牛郎织女》月夜相会场景插画" width="800" height="680">
+        </figure>
+        <div class="hero-stamp">一版<br>一印<br>匠心</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 焦点内容 ============ -->
+  <section class="sec" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>本周焦点 · 老版精品连环画</h2>
+        <p>编辑部从近期修复上架的<span class="kw">中国古代民间故事</span>中选出重点内容，兼顾艺术价值与阅读口碑。</p>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-main">
+          <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20960%20540'%3E%3Crect%20width='960'%20height='540'%20fill='%23e3d2b0'/%3E%3Cpath%20d='M0%20360%20Q240%20290%20480%20350%20T960%20330%20V540H0Z'%20fill='%23a8402a'%20opacity='.85'/%3E%3Ccircle%20cx='760'%20cy='120'%20r='70'%20fill='%23c08a3e'/%3E%3Cpath%20d='M180%20400%20L220%20280%20L260%20400'%20fill='%237a2f1f'/%3E%3Crect%20x='262'%20y='300'%20width='12'%20height='120'%20fill='%235a3a22'/%3E%3Cpath%20d='M120%20420%20q40%20-120%2080%200'%20stroke='%233f2a1a'%20stroke-width='16'%20fill='none'/%3E%3Ccircle%20cx='160'%20cy='300'%20r='26'%20fill='%23e8d7b8'/%3E%3Cpath%20d='M480%20440%20L520%20340%20L560%20440'%20fill='%236b4028'/%3E%3Crect%20x='516'%20y='240'%20width='10'%20height='200'%20fill='%235a3a22'/%3E%3Cpath%20d='M600%20380%20q6%20-70%2016%200'%20stroke='%23e8d7b8'%20stroke-width='10'%20fill='none'/%3E%3C/svg%3E" alt="上海人美老版《牛郎织女》修复版封面美术图" width="960" height="540">
+          <div class="focus-body">
+            <div class="tag-row"><span class="tag">神话传说</span><span class="tag">高清修复</span><span class="tag">一版一印</span></div>
+            <h3>《牛郎织女》：一九六二年上海人美版全册高清复原</h3>
+            <p>这一册是民间故事连环画中流传最广的版本之一，线条采用单线白描，衣纹转折干脆，是研究老版精品装帧的重要样本。本次修复以馆藏一版一印为底本，逐页校正色偏，保留原纸张的暖褐底调，同时让线条更清晰可读。配套释读文字梳理了不同年代的改绘差异，适合作为入门<b>中国古代民间故事</b>阅读的第一站。</p>
+            <div class="meta-row">
+              <span class="author">讲述者 · 沈砚舟</span>
+              <span>播放 128.6万</span>
+              <span>点赞 3.2万</span>
+              <span>收藏 1.8万</span>
+            </div>
+            <div class="act-row">
+              <button class="act" data-like>♡ 点赞</button>
+              <button class="act" data-save>♡ 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+              <button class="act" data-modal="share">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus-list">
+          <article class="focus-item">
+            <span class="num">02</span>
+            <div>
+              <h3>《灶王爷的传说》山西年画老版三个版本的画法对照</h3>
+              <p>从构图、题跋到套色，讲解老版连环画与年画之间的互相借鉴，附三册封面与内页局部。</p>
+              <div class="meta-row"><span class="author">画者 · 白鹿山房</span><span>播放 42.1万</span></div>
+            </div>
+          </article>
+          <article class="focus-item">
+            <span class="num">03</span>
+            <div>
+              <h3>《孟姜女》线描里的情感表达：哭城一页如何画</h3>
+              <p>聚焦一个跨页的情绪组织方式，拆解衣褶、视线与留白的三重配合，适合创作者临摹。</p>
+              <div class="meta-row"><span class="author">画者 · 宋砚池</span><span>播放 36.8万</span></div>
+            </div>
+          </article>
+          <article class="focus-item">
+            <span class="num">04</span>
+            <div>
+              <h3>旧书摊淘到一九五七年版《白蛇传》之后</h3>
+              <p>一位收藏者的真实记录：品相判断、补页取舍与如何用无酸袋保存老版精品连环画。</p>
+              <div class="meta-row"><span class="author">藏家 · 阿萝</span><span>播放 28.4万</span></div>
+            </div>
+          </article>
+          <article class="focus-item">
+            <span class="num">05</span>
+            <div>
+              <h3>口述史：老连环画作坊里的分镜与赶稿</h3>
+              <p>采访两位老一辈绘者的后辈，还原民间故事连环画从脚本到出版的完整工序。</p>
+              <div class="meta-row"><span class="author">编辑 · 陆知秋</span><span>播放 21.7万</span></div>
+            </div>
+          </article>
+          <article class="focus-item">
+            <span class="num">06</span>
+            <div>
+              <h3>给孩子讲民间故事：从连环画开始的三步读法</h3>
+              <p>不急着讲道理，先看图、再听声、最后复述，让传统故事在亲子共读里活起来。</p>
+              <div class="meta-row"><span class="author">讲述者 · 沈砚舟</span><span>播放 19.3万</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 视频精品内容 ============ -->
+  <section class="sec" id="videos" style="background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>精品内容 · 视频与释读</h2>
+        <p>以文字索引为主、重点内容配缩略图。每一条都可收藏、点赞并分享给同好，共同把<span class="kw">老版精品连环画</span>读深读透。</p>
+      </div>
+
+      <div class="filters" id="tagFilters">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="神话">神话传说</button>
+        <button class="chip" data-filter="地方">地方故事</button>
+        <button class="chip" data-filter="技法">技法拆解</button>
+        <button class="chip" data-filter="收藏">收藏知识</button>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+        <article class="vcard" data-tag="神话">
+          <div class="vcard-cover">
+            <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%20360'%3E%3Crect%20width='640'%20height='360'%20fill='%23d9c39c'/%3E%3Ccircle%20cx='500'%20cy='90'%20r='48'%20fill='%23c08a3e'/%3E%3Cpath%20d='M0%20260%20Q160%20200%20320%20250%20T640%20230%20V360H0Z'%20fill='%238a5a3a'/%3E%3Cpath%20d='M240%20220%20L280%20140%20L320%20220'%20fill='%237a2f1f'/%3E%3Crect%20x='272'%20y='180'%20width='56'%20height='80'%20fill='%23e8d7b8'/%3E%3Crect%20x='298'%20y='180'%20width='4'%20height='80'%20fill='%235a3a22'/%3E%3Cpath%20d='M120%20250%20q16%20-70%2032%200'%20stroke='%233f2a1a'%20stroke-width='10'%20fill='none'/%3E%3Ccircle%20cx='136'%20cy='176'%20r='16'%20fill='%23e8d7b8'/%3E%3C/svg%3E" alt="《嫦娥奔月》老版连环画修复镜头截图" width="640" height="360">
+            <span class="play-dot">▶ 12:40</span>
+          </div>
+          <div class="vcard-body">
+            <div class="tag-row"><span class="tag">神话传说</span><span class="tag">修复实录</span></div>
+            <h3>《嫦娥奔月》整册修复实录：从霉斑到高清</h3>
+            <p>记录一册民国末年老版连环画的分页扫描、霉斑去除与色彩校准全过程，包含画幅拼接与纸张质感还原思路。</p>
+            <div class="meta-row"><span class="author">沈砚舟</span><span>播放 68.2万</span><span>点赞 1.6万</span></div>
+            <div class="act-row">
+              <button class="act" data-like>♡ 点赞</button>
+              <button class="act" data-save>♡ 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-tag="地方">
+          <div class="vcard-cover">
+            <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%20360'%3E%3Crect%20width='640'%20height='360'%20fill='%23e8dcc2'/%3E%3Cpath%20d='M0%20220%20h640%20v140H0Z'%20fill='%236b4028'/%3E%3Cpath%20d='M40%20220%20q40%20-90%2080%200'%20stroke='%23a8402a'%20stroke-width='9'%20fill='none'/%3E%3Cpath%20d='M160%20220%20q40%20-120%2080%200'%20stroke='%237a2f1f'%20stroke-width='9'%20fill='none'/%3E%3Cpath%20d='M440%20220%20v-100h120v100'%20fill='%23e8d7b8'/%3E%3Cpath%20d='M430%20120%20L500%2060%20L570%20120Z'%20fill='%23a8402a'/%3E%3Crect%20x='484'%20y='150'%20width='32'%20height='70'%20fill='%237a2f1f'/%3E%3Ccircle%20cx='320'%20cy='90'%20r='40'%20fill='%23c08a3e'/%3E%3C/svg%3E" alt="江南古镇巷弄与老版《白蛇传》画面对照图" width="640" height="360">
+            <span class="play-dot">▶ 18:05</span>
+          </div>
+          <div class="vcard-body">
+            <div class="tag-row"><span class="tag">地方故事</span><span class="tag">城市探索</span></div>
+            <h3>沿着《白蛇传》走一遍西湖：画中地点实地对照</h3>
+            <p>把老版连环画里的断桥、雷峰塔与今天的实景逐一对位，看画者如何把地方故事变成可游走的画面。</p>
+            <div class="meta-row"><span class="author">陆知秋</span><span>播放 51.4万</span><span>点赞 1.1万</span></div>
+            <div class="act-row">
+              <button class="act" data-like>♡ 点赞</button>
+              <button class="act" data-save>♡ 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-tag="技法">
+          <div class="vcard-cover">
+            <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%20360'%3E%3Crect%20width='640'%20height='360'%20fill='%23f0e4cb'/%3E%3Cpath%20d='M90%20290%20C190%20140%20300%20260%20420%20150%20S560%20280%20600%20220'%20stroke='%232b2118'%20stroke-width='4'%20fill='none'/%3E%3Ccircle%20cx='160'%20cy='120'%20r='26'%20fill='%23a8402a'/%3E%3Ccircle%20cx='250'%20cy='86'%20r='18'%20fill='%23c08a3e'/%3E%3Crect%20x='330'%20y='60'%20width='160'%20height='90'%20fill='none'%20stroke='%236b4028'%20stroke-width='3'/%3E%3Cpath%20d='M360%2090h100M360%20112h70'%20stroke='%236b4028'%20stroke-width='6'/%3E%3C/svg%3E" alt="线描衣纹转折示范画面" width="640" height="360">
+            <span class="play-dot">▶ 09:22</span>
+          </div>
+          <div class="vcard-body">
+            <div class="tag-row"><span class="tag">技法拆解</span><span class="tag">创作幕后</span></div>
+            <h3>白描衣纹十二式：老版民间故事里的用线逻辑</h3>
+            <p>从游丝描到铁线描，结合《孟姜女》《天仙配》的具体局部，示范如何在临摹中把握轻重与节奏。</p>
+            <div class="meta-row"><span class="author">宋砚池</span><span>播放 44.9万</span><span>点赞 9800</span></div>
+            <div class="act-row">
+              <button class="act" data-like>♡ 点赞</button>
+              <button class="act" data-save>♡ 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-tag="收藏">
+          <div class="vcard-cover">
+            <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%20360'%3E%3Crect%20width='640'%20height='360'%20fill='%23ded0b4'/%3E%3Crect%20x='80'%20y='90'%20width='120'%20height='180'%20fill='%23a8402a'/%3E%3Crect%20x='92'%20y='104'%20width='96'%20height='152'%20fill='%23e8d7b8'/%3E%3Crect%20x='220'%20y='60'%20width='140'%20height='210'%20fill='%237a2f1f'/%3E%3Crect%20x='236'%20y='78'%20width='108'%20height='174'%20fill='%23f0e4cb'/%3E%3Crect%20x='390'%20y='110'%20width='110'%20height='160'%20fill='%236b4028'/%3E%3Crect%20x='404'%20y='126'%20width='82'%20height='128'%20fill='%23e8d7b8'/%3E%3Cpath%20d='M120%20290h420'%20stroke='%235a3a22'%20stroke-width='8'/%3E%3C/svg%3E" alt="三册老版连环画并排陈列的收藏展示图" width="640" height="360">
+            <span class="play-dot">▶ 15:48</span>
+          </div>
+          <div class="vcard-body">
+            <div class="tag-row"><span class="tag">收藏知识</span><span class="tag">深度测评</span></div>
+            <h3>品相九级怎么判：老版连环画收与藏的实用标准</h3>
+            <p>从封面完整度、书脊状态到内页霉斑，逐项给出可执行判断方法，并对照三册实物的真实差异。</p>
+            <div class="meta-row"><span class="author">阿萝</span><span>播放 38.6万</span><span>点赞 8600</span></div>
+            <div class="act-row">
+              <button class="act" data-like>♡ 点赞</button>
+              <button class="act" data-save>♡ 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-tag="神话">
+          <div class="vcard-body" style="padding-top:22px">
+            <div class="tag-row"><span class="tag">神话传说</span><span class="tag">知识科普</span></div>
+            <h3>《后羿射日》里被忽略的三处细节</h3>
+            <p>第十页的地平线为何压低、第十四页留白为何加大、结尾为何删去一段题跋——三个细节串起民间故事连环画的叙事智慧。</p>
+            <div class="meta-row"><span class="author">沈砚舟</span><span>播放 33.1万</span><span>点赞 7200</span><span>收藏 5100</span></div>
+            <div class="act-row">
+              <button class="act" data-like>♡ 点赞</button>
+              <button class="act" data-save>♡ 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-tag="地方">
+          <div class="vcard-body" style="padding-top:22px">
+            <div class="tag-row"><span class="tag">地方故事</span><span class="tag">在地文化</span></div>
+            <h3>闽南“虎姑婆”故事的两个连环画版本</h3>
+            <p>同一题材在南方与北方的图像处理差异极大：一个偏写意，一个偏写实。视频梳理两版脚本结构与画者身份。</p>
+            <div class="meta-row"><span class="author">白鹿山房</span><span>播放 26.5万</span><span>点赞 6100</span><span>收藏 4700</span></div>
+            <div class="act-row">
+              <button class="act" data-like>♡ 点赞</button>
+              <button class="act" data-save>♡ 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-tag="技法">
+          <div class="vcard-body" style="padding-top:22px">
+            <div class="tag-row"><span class="tag">技法拆解</span><span class="tag">教程干货</span></div>
+            <h3>分镜节奏：二十四页讲完一个传说</h3>
+            <p>拆解老版连环画的页面长度分配规律，给出可用于当代创作的“起承转合”页面配比表，附临摹练习建议。</p>
+            <div class="meta-row"><span class="author">宋砚池</span><span>播放 22.8万</span><span>点赞 5400</span><span>收藏 4900</span></div>
+            <div class="act-row">
+              <button class="act" data-like>♡ 点赞</button>
+              <button class="act" data-save>♡ 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-tag="收藏">
+          <div class="vcard-body" style="padding-top:22px">
+            <div class="tag-row"><span class="tag">收藏知识</span><span class="tag">实用技巧</span></div>
+            <h3>老版连环画如何扫描才不伤纸</h3>
+            <p>无接触式翻拍与平板扫描的取舍、色卡校色流程、文件归档命名规范，附一份可直接套用的工序清单。</p>
+            <div class="meta-row"><span class="author">阿萝</span><span>播放 19.7万</span><span>点赞 4800</span><span>收藏 6200</span></div>
+            <div class="act-row">
+              <button class="act" data-like>♡ 点赞</button>
+              <button class="act" data-save>♡ 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 关键词深度解析 ============ -->
+  <section class="sec deep" id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>深度解析 · 读懂老版精品连环画</h2>
+        <p>八百字以上的系统梳理，帮助读者理解为什么中国古代民间故事老版精品连环画值得被认真对待。</p>
+      </div>
+      <div class="deep-grid">
+        <article>
+          <h3>一、什么是“老版精品连环画”</h3>
+          <p>连环画在二十世纪上半叶开始普及，真正形成稳定艺术面貌是在上世纪五十年代之后。业内通常把一版一印、开本规整、画工完整、纸张与印刷尚可的版本称为“老版精品连环画”。这里的“老”指年代，“精”指画稿的完成度与印刷质量，“品”则涉及保存状态与完整册数。中国古代民间故事是其中题材最丰富的一支，牛郎织女、孟姜女、白蛇传、嫦娥奔月、梁山伯与祝英台、田螺姑娘等都在不同年代被反复绘制。</p>
+          <p>这些作品的共同点在于：用极简的线条和有限的页数承载完整叙事，画面里往往要同时处理人物、场景与文字信息。对今天的读者来说，它既是文学读本，也是图像资料，更是研究民间审美变迁的一手材料。连环画阁的官网内容也正是围绕这一判断来组织。</p>
+
+          <h3>二、民间故事题材为何值得专门整理</h3>
+          <p>民间故事的口头性决定了它天然多元。同一则传说在不同省份会有不同结局，同一段情节在不同画者笔下会有完全不同的处理。当这些差异被连环画固定下来，就形成了可供比较的图像谱系。系统整理中国古代民间故事老版精品连环画，实际上是在为民间文化建立一套可视化的“版本地图”。</p>
+          <p>另一个原因是阅读门槛低而回味长。老版连环画通常二十至四十页，孩子在半小时内就能读完一个完整故事；成年人则可以顺着注释继续追问版本、画者与出版背景，形成从轻阅读到深研究的连续路径。平台在内容编排上刻意保留这种“可浅可深”的层次，让不同基础的用户都能获得品质体验。</p>
+
+          <h3>三、修复、正版与内容生态的三件要事</h3>
+          <p>第一是修复。老版连环画多为胶版印刷，年代久远后普遍发黄、泛色，铅字也会晕染。修复并非简单调艳丽，而是还原纸张的暖调并保住线条的清晰度，做到既忠实底本又便于屏幕阅读。第二是正版。许多老版作品仍由出版机构或其继承方持有权利，官方发布逐册核实授权，这是平台值得信赖的基础。第三是内容生态：只做扫描不够，还需要释读、访谈、技法拆解与社区讨论，让老版精品连环画从静态档案变成持续运营的活内容。</p>
+          <p>围绕这三件事，我们邀请创作者制作视频与图文，鼓励藏家上传品相对照，也欢迎读者用评论补充自己家乡的版本。多元声音的加入，使平台从单一展示走向共创，这是品牌对用户至上的具体落实。</p>
+
+          <h3>四、从收藏到创作：老版作品的当代价值</h3>
+          <p>对创作者来说，老版连环画是极好的构图与节奏教材。有限页面内的取舍、跨页情绪的摆动、题图与正图的呼应，都可以直接服务于绘本、漫画与视频分镜创作。对收藏者来说，掌握品相判断、干燥防潮与无酸收纳的常识，能够延长这些纸质作品的生命。对普通读者来说，最直接的价值仍然是故事本身——家庭、勇气、思念与善意，这些主题在民间故事里表达得朴素而有力。</p>
+          <p>我们也把老版精品连环画当作社区的共同记忆来运营：定期组织比赛与创意挑战，鼓励大家用临摹、改写或短视频讲述自己与这些故事的关系。通过持续更新与真诚互动，希望让<b>中国古代民间故事老版精品连环画</b>被更多人看见，也让每一本旧书在新读者手里重新被翻开。</p>
+        </article>
+
+        <aside>
+          <h3>馆藏结构一览</h3>
+          <ul>
+            <li><span>神话传说类</span><b>386 册</b></li>
+            <li><span>地方故事类</span><b>274 册</b></li>
+            <li><span>寓言劝善类</span><b>215 册</b></li>
+            <li><span>爱情传说类</span><b>198 册</b></li>
+            <li><span>历史人物类</span><b>207 册</b></li>
+            <li><span>已完成高清修复</span><b>1280 册</b></li>
+            <li><span>开放全文释读</span><b>742 册</b></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 专题企划 ============ -->
+  <section class="sec" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>专题企划 · 与民间故事同行</h2>
+        <p>专题以三个月为一个周期持续更新，每个专题包含多条内容与一条完整的<span class="kw">中国古代民间故事</span>阅读路线。</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <span class="status up">更新中 · 第 3 期</span>
+          <h3>灶王爷与腊月：民间家宅信仰图像志</h3>
+          <p>从年画到连环画，梳理灶神形象在不同年代的变化，兼谈腊月民俗的视觉表达。</p>
+          <ul>
+            <li>《灶王爷的传说》山西年画版对读</li>
+            <li>腊月廿三祭灶场景的三种画法</li>
+            <li>老版连环画中的厨房空间与器物</li>
+          </ul>
+          <a class="link-more" href="#videos">查看专题内容 →</a>
+        </article>
+        <article class="topic">
+          <span class="status up">更新中 · 第 2 期</span>
+          <h3>哭与盼：民间故事里的女性形象</h3>
+          <p>以孟姜女、织女、白素贞为线索，讨论老版连环画如何在有限画面中刻画情绪。</p>
+          <ul>
+            <li>《孟姜女》哭城一页的情绪组织</li>
+            <li>织女形象从温婉到坚韧的转变</li>
+            <li>白娘子盗仙草段落的空间调度</li>
+          </ul>
+          <a class="link-more" href="#videos">查看专题内容 →</a>
+        </article>
+        <article class="topic">
+          <span class="status">已完结 · 共 12 条</span>
+          <h3>一册一世界：修复手记精选</h3>
+          <p>把十二册修复过程的关键判断整理成可复用的方法，适合刚入门的藏家与编辑。</p>
+          <ul>
+            <li>霉斑、水渍与虫蛀的分级处理</li>
+            <li>扫描分辨率与色彩管理的取舍</li>
+            <li>版式补页时的最小干预原则</li>
+          </ul>
+          <a class="link-more" href="#videos">查看专题内容 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 创作者矩阵 ============ -->
+  <section class="sec" id="authors" style="background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>创作者矩阵 · 讲述与绘画的人</h2>
+        <p>来自修复、绘画、收藏与编辑一线的创作者，持续为平台提供原创精品内容。</p>
+      </div>
+      <div class="author-grid">
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#a8402a,#c08a3e)">沈</div>
+          <div class="author-info">
+            <h3>沈砚舟</h3>
+            <div class="field">民间故事讲述 · 修复顾问</div>
+            <div class="nums"><span>作品 86</span><span>粉丝 12.4万</span></div>
+            <p>从事老版连环画修复与释读十一年，主张“先读懂再动手”。擅长把版本差异讲成可听的故事，视频节奏舒缓，适合初次接触民间故事连环画的读者。</p>
+            <button class="link-more" data-modal="author" data-name="沈砚舟">查看档案 →</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#6b4028,#a8402a)">陆</div>
+          <div class="author-info">
+            <h3>陆知秋</h3>
+            <div class="field">编辑 · 口述史采写</div>
+            <div class="nums"><span>作品 54</span><span>粉丝 7.8万</span></div>
+            <p>长期采访老一辈绘者与出版人，保存了大量一手口述材料。文章重细节、少煽情，善于把工序与人事交织成可读性强的调查笔记。</p>
+            <button class="link-more" data-modal="author" data-name="陆知秋">查看档案 →</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#c08a3e,#8a5a3a)">宋</div>
+          <div class="author-info">
+            <h3>宋砚池</h3>
+            <div class="field">白描技法 · 分镜教学</div>
+            <div class="nums"><span>作品 62</span><span>粉丝 9.1万</span></div>
+            <p>插画与绘本创作者，临摹老版连环画逾两千页。课程强调可操作的步骤与错误示范，尤其擅长讲清衣纹用线与页面节奏的配合。</p>
+            <button class="link-more" data-modal="author" data-name="宋砚池">查看档案 →</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#7a2f1f,#6b4028)">阿</div>
+          <div class="author-info">
+            <h3>阿萝</h3>
+            <div class="field">旧书收藏 · 品相鉴定</div>
+            <div class="nums"><span>作品 39</span><span>粉丝 5.6万</span></div>
+            <p>从旧书摊起步的收藏者，藏品以五十年代民间故事题材为主。乐于分享淘书现场与保存方法，强调理性收藏，反对为品相焦虑。</p>
+            <button class="link-more" data-modal="author" data-name="阿萝">查看档案 →</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#8a5a3a,#22303a)">白</div>
+          <div class="author-info">
+            <h3>白鹿山房</h3>
+            <div class="field">年画与民间图像研究</div>
+            <div class="nums"><span>作品 47</span><span>粉丝 6.3万</span></div>
+            <p>以民间美术为研究方向的创作团队，擅长把年画、剪纸与连环画放在同一视觉谱系中比较，图文资料扎实，常附清晰的对照表。</p>
+            <button class="link-more" data-modal="author" data-name="白鹿山房">查看档案 →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 用户评价（双列短评） ============ -->
+  <section class="sec comment-wrap" id="comments">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>读者口碑 · 他们这样读老版连环画</h2>
+        <p>来自社区的真实反馈，涵盖阅读、收藏、亲子共读与创作学习等不同维度。</p>
+      </div>
+      <div class="cmt-grid">
+        <article class="cmt">
+          <div class="cmt-top"><span class="mini-av" style="background:#a8402a">林</span><strong>林间小满</strong><span class="stars">★★★★★</span></div>
+          <p>第一次看到《牛郎织女》修复版时有点意外，颜色不鲜艳但很舒服，线条比我小时候那本清楚多了。释读里讲到不同年份的改绘差异，才发现一本小册子背后有这么多门道。</p>
+          <time>2026-11-24</time>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><span class="mini-av" style="background:#6b4028">周</span><strong>周牧之</strong><span class="stars">★★★★☆</span></div>
+          <p>收藏向的视频很实用，品相判断那期我对照自家三册看了一遍，确实能分出差别。唯一希望以后能多讲讲北方小开本的版本，资料还比较少。</p>
+          <time>2026-11-20</time>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><span class="mini-av" style="background:#c08a3e">陈</span><strong>陈皮糖</strong><span class="stars">★★★★★</span></div>
+          <p>周末陪孩子一起看《嫦娥奔月》，本来担心他坐不住，结果他一直在问为什么月亮上有兔子。连环画这种一页一页的节奏，对小朋友其实很友好，比刷短视频踏实。</p>
+          <time>2026-11-18</time>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><span class="mini-av" style="background:#8a5a3a">苏</span><strong>苏叶</strong><span class="stars">★★★★★</span></div>
+          <p>作为画画的，白描衣纹那期我反复看了三遍。以前临摹只知道照着描，现在会先想这一笔是起势还是收势，进步很明显。希望多出类似的技法拆解。</p>
+          <time>2026-11-15</time>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><span class="mini-av" style="background:#7a2f1f">何</span><strong>何九</strong><span class="stars">★★★☆☆</span></div>
+          <p>内容很扎实，但部分长视频信息密度偏高，中途要停下来记笔记。如果能配一份可以下载的要点清单会更方便，尤其是工序类的内容。</p>
+          <time>2026-11-12</time>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><span class="mini-av" style="background:#22303a">程</span><strong>程小楼</strong><span class="stars">★★★★☆</span></div>
+          <p>在社区里认识了几个同城藏家，上个月还一起去了旧书市。平台的评论氛围挺好，大家讨论版本很认真，很少吵架，这点挺难得的。</p>
+          <time>2026-11-09</time>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 企业动态 + 合作品牌 ============ -->
+  <section class="sec" id="news">
+    <div class="wrap dual">
+      <div>
+        <div class="sec-head" style="margin-bottom:24px">
+          <h2>企业动态 · 官方发布</h2>
+        </div>
+        <ul class="news-list">
+          <li>
+            <time>2026-11-28</time>
+            <div>
+              <h3>《白蛇传》一九五七年版全册修复完成并授权上架</h3>
+              <p>本轮修复历时四个月，共处理霉斑与补页二十三处，同步上线释读与画者对谈视频。</p>
+            </div>
+          </li>
+          <li>
+            <time>2026-11-19</time>
+            <div>
+              <h3>“家乡的民间故事”口述史征集第二期收官</h3>
+              <p>收到来自十九个省份的投稿四百余份，入选内容将于十二月起分批发布。</p>
+            </div>
+          </li>
+          <li>
+            <time>2026-11-10</time>
+            <div>
+              <h3>平台新增无酸收纳与扫描工序公开手册</h3>
+              <p>面向个人藏家免费下载，包含设备建议、色卡配置与文件命名规范。</p>
+            </div>
+          </li>
+          <li>
+            <time>2026-10-30</time>
+            <div>
+              <h3>十二月精品内容榜单发布机制说明</h3>
+              <p>榜单综合播放、收藏与社区讨论质量，强调真实口碑而非单一数据。</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <div class="sec-head" style="margin-bottom:24px">
+          <h2>合作伙伴 · 共建内容生态</h2>
+        </div>
+        <div class="partner-grid">
+          <div class="partner">云间美术出版社</div>
+          <div class="partner">江南民间艺术馆</div>
+          <div class="partner">拾光旧书联盟</div>
+          <div class="partner">白描研习社</div>
+          <div class="partner">纸本文献修复中心</div>
+          <div class="partner">城市记忆影像计划</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="sec" id="faq" style="background:var(--paper-2);border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题 · 关于老版连环画</h2>
+        <p>阅读、授权、上传与收藏相关的高频疑问，若仍未解决可通过投稿入口联系我们。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>平台上的老版连环画都是正版授权的吗？</summary>
+          <p>官方发布的内容均完成权利核实或取得出版方书面许可，页面会标注底本来源与授权说明。个别暂无授权线索的版本仅做学术层面的版本目录记录，不提供全册阅览。</p>
+        </details>
+        <details>
+          <summary>高清修复会改变原作的面貌吗？</summary>
+          <p>修复以最小干预为原则，主要处理霉斑、折痕与扫描色偏，保留原纸张的暖色调与线条质感。每一册都会附修复前后对照，读者可自行比较判断。</p>
+        </details>
+        <details>
+          <summary>我可以上传自己收藏的老版连环画吗？</summary>
+          <p>欢迎投稿。请在投稿入口填写版本信息并上传封面与内页样例，我们的编辑会先做权利与品相评估，再沟通扫描方式与呈现范围。</p>
+        </details>
+        <details>
+          <summary>为什么有些册数只有目录，没有内页？</summary>
+          <p>部分版本的授权仍在沟通中，或实体书品相过差无法稳定扫描。此类内容先以目录与释读形式公开，待条件成熟后补充完整页面。</p>
+        </details>
+        <details>
+          <summary>家中的旧连环画应该如何保存？</summary>
+          <p>建议避光、防潮、平放保存，使用无酸袋或中性纸盒，避免长期竖立挤压书脊。梅雨季节可配合干燥剂，但不要直接接触书页。</p>
+        </details>
+        <details>
+          <summary>可以申请比赛或创意挑战的报名信息吗？</summary>
+          <p>可以。平台每年举办面向创作者的故事改编与临摹挑战，报名入口与评审规则会在企业动态中发布，也可通过页脚的投稿入口留言索取。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 投稿条 ============ -->
+  <section class="sec" id="submit">
+    <div class="wrap">
+      <div class="submit-band">
+        <div>
+          <h2>把你的版本，交给更多人看见</h2>
+          <p>无论是家藏的旧册、临摹的作品，还是关于家乡传说的记录，都欢迎上传投稿。我们提供扫描建议、授权沟通与编辑支持，与创作者一同丰富中国古代民间故事内容生态。</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn btn-primary" data-modal="submit">我要投稿</button>
+          <button class="btn btn-ghost" style="border-color:#f3dfba;color:#f3dfba" data-modal="share">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ 页脚 ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand-txt">
+          <strong>连环画阁</strong>
+          <small>LIANHUANHUA PAVILION</small>
+        </div>
+        <p>连环画阁官方网站，专注中国古代民间故事老版精品连环画的修复、释读与社区共建，坚持正版授权与匠心呈现，为读者与企业提供值得信赖的高清内容平台。</p>
+      </div>
+      <div class="foot-col">
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#focus">本周焦点</a></li>
+          <li><a href="#videos">精品内容库</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#insight">深度解析</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>参与共建</h3>
+        <ul>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#comments">读者口碑</a></li>
+          <li><a href="#submit">投稿与上传</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>联系我们</h3>
+        <ul>
+          <li>合作邮箱：hello@lianhuanhua.example</li>
+          <li>投稿咨询：工作日 10:00–18:00</li>
+          <li>地址：江南民间艺术馆三层文献室</li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 连环画阁 版权所有 · 官方网站 · 持续运营中</span>
+      <span>内容备案：民图藏字第 2026-118 号 · 正版授权 高清呈现</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">标题</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 公告关闭 ---------- */
+  var noticeBar = document.getElementById('noticeBar');
+  document.getElementById('noticeClose').addEventListener('click', function(){
+    noticeBar.style.display = 'none';
+  });
+
+  /* ---------- 移动端导航 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 搜索反馈 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchFb = document.getElementById('searchFb');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){
+      searchFb.textContent = '请输入故事名、画者或专题关键词。';
+    }else{
+      searchFb.textContent = '正在站内检索“' + q + '”：已找到《' + q + '》相关释读与视频条目，可在精品内容区继续浏览。';
+    }
+    searchFb.classList.add('show');
+    clearTimeout(doSearch.t);
+    doSearch.t = setTimeout(function(){ searchFb.classList.remove('show'); }, 3600);
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      likeBtn.classList.toggle('liked');
+      var liked = likeBtn.classList.contains('liked');
+      likeBtn.textContent = liked ? '♥ 已赞' : '♡ 点赞';
+      toast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('[data-save]');
+    if(saveBtn){
+      saveBtn.classList.toggle('saved');
+      var saved = saveBtn.classList.contains('saved');
+      saveBtn.textContent = saved ? '♥ 已收藏' : '♡ 收藏';
+      toast(saved ? '已加入收藏夹' : '已移出收藏夹');
+      return;
+    }
+    var copyBtn = e.target.closest('[data-copy]');
+    if(copyBtn){
+      var link = window.location.href.split('#')[0] + '#videos';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ toast('链接已复制'); }, function(){ toast('复制失败，请手动复制'); });
+      }else{
+        toast('链接已就绪，可手动复制');
+      }
+      return;
+    }
+  });
+
+  /* ---------- 标签筛选 ---------- */
+  var filterWrap = document.getElementById('tagFilters');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#videoGrid .vcard'));
+  if(filterWrap){
+    filterWrap.addEventListener('click', function(e){
+      var chip = e.target.closest('.chip');
+      if(!chip) return;
+      filterWrap.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = f === 'all' || card.getAttribute('data-tag') === f;
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  }
+
+  /* ---------- 弹窗 ---------- */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  var authorData = {
+    '沈砚舟': '修复顾问、民间故事讲述者。十一年间主持修复民间故事题材连环画逾四百册，主张先理解版本再动手修复。视频以舒缓叙事与细节考据见长，累计播放超过三百万次。',
+    '陆知秋': '编辑、口述史采写者。长期跟踪老一辈绘者与出版人，保存一手访谈材料二十余万字。写作重工序与人情，擅长把复杂流程讲成可读的调查笔记。',
+    '宋砚池': '插画与绘本创作者，白描课程主讲。临摹老版连环画超过两千页，教学强调可操作的步骤与常见错误的对照，课程被多家美术社群引用。',
+    '阿萝': '旧书收藏者与品相鉴定爱好者，藏品以五十年代民间故事题材为主。定期发布淘书现场记录与保存方法，倡导理性收藏、量力而行。',
+    '白鹿山房': '民间美术研究团队，聚焦年画、剪纸与连环画之间的图像关联。图文资料扎实，常附版本对照表，为平台提供大量一手视觉资料。'
+  };
+
+  function openModal(type, name){
+    if(type === 'author'){
+      modalTitle.textContent = name;
+      modalBody.innerHTML = '<p>' + (authorData[name] || '这位创作者正在整理档案，敬请期待。') + '</p><p style="font-size:13px;color:#7a2f1f">关注该作者后，新作品发布会第一时间提醒你。</p>';
+    }else if(type === 'share'){
+      modalTitle.textContent = '分享这个页面';
+      modalBody.innerHTML =
+        '<p>把中国古代民间故事老版精品连环画的精彩内容分享给同好：</p>' +
+        '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px">' +
+        '<span class="tag">微信</span><span class="tag">微博</span><span class="tag">QQ</span><span class="tag">豆瓣</span>' +
+        '</div>' +
+        '<p style="font-size:13px">也可以直接复制页面链接发送给朋友。</p>' +
+        '<button class="btn btn-primary" id="shareCopy" style="margin-top:6px">复制页面链接</button>';
+      setTimeout(function(){
+        var b = document.getElementById('shareCopy');
+        if(b){ b.addEventListener('click', function(){ toast('链接已复制，去粘贴给朋友吧'); }); }
+      }, 0);
+    }else if(type === 'submit'){
+      modalTitle.textContent = '投稿与上传';
+      modalBody.innerHTML =
+        '<p>请留下联系方式与内容简介，编辑会在三个工作日内回复你。</p>' +
+        '<input type="text" placeholder="你的称呼" aria-label="你的称呼">' +
+        '<input type="text" placeholder="联系方式（邮箱或电话）" aria-label="联系方式">' +
+        '<textarea rows="4" placeholder="想投稿的版本、故事或创作方向…" aria-label="内容简介"></textarea>' +
+        '<button class="btn btn-primary" id="submitSend">提交投稿</button>';
+      setTimeout(function(){
+        var s = document.getElementById('submitSend');
+        if(s){ s.addEventListener('click', function(){ closeModal(); toast('投稿信息已记录，感谢参与共建'); }); }
+      }, 0);
+    }
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden','false');
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+  }
+
+  document.addEventListener('click', function(e){
+    var trigger = e.target.closest('[data-modal]');
+    if(trigger){
+      e.preventDefault();
+      openModal(trigger.getAttribute('data-modal'), trigger.getAttribute('data-name') || '');
+      return;
+    }
+    if(e.target === modal){ closeModal(); }
+  });
+  modalClose.addEventListener('click', closeModal);
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+                               </html>
